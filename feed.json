@@ -1,1 +1,5 @@
-{"version": "1.7", "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/v1.7/Kwestan4.exe", "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/v1.7/kwestan.zip"}
+{
+  "version": "1.8",
+  "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/v1.8/Kwestan4.exe",
+  "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/v1.8/kwestan.zip"
+}
