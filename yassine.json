@@ -1,8 +1,8 @@
 {
-  "version": "1.27 هذا التحديث يجعل الكتابة والنافذة تناسب مساحة سطح المكتب",
+  "version": "1.28 هذا التحديث يجعل الكتابة والأعمدة تتبع تصغير النافذة وتكبير الشاشة",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "هذا التحديث يجعل الكتابة والنافذة تناسب مساحة سطح المكتب",
+  "note": "هذا التحديث يجعل الكتابة والأعمدة تتبع تصغير النافذة وتكبير الشاشة",
   "kwestan_version": "1.26 هذا التحديث يصل من الإنترنت ثم يغلق البرنامج ويفتحه",
   "kwestan_note": "هذا التحديث يصل من الإنترنت ثم يغلق البرنامج ويفتحه",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe"
