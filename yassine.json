@@ -3,7 +3,7 @@
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
   "note": "هذا التحديث يحسب أسبوع التداول من الاثنين حتى نهاية الجمعة بتوقيت الدولة التي فُتح فيها البرنامج",
-  "kwestan_version": "1.27 هذا التحديث يرسم فيبو الشمعة عندما تكون أرقام الرسم واضحة",
-  "kwestan_note": "هذا التحديث يرسم فيبو الشمعة عندما تكون أرقام الرسم واضحة",
+  "kwestan_version": "1.28 هذا التحديث يحسب أسبوع التداول من الاثنين حتى نهاية الجمعة بتوقيت الدولة التي فُتح فيها البرنامج",
+  "kwestan_note": "هذا التحديث يحسب أسبوع التداول من الاثنين حتى نهاية الجمعة بتوقيت الدولة التي فُتح فيها البرنامج",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe"
 }
