@@ -1,6 +1,9 @@
 {
   "version": "1.25 هذا التحديث يفتح النافذة بعد إصلاح اسم ضبط الرسم",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
-  "mac": "",
-  "note": "هذا التحديث يفتح النافذة بعد إصلاح اسم ضبط الرسم"
+  "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
+  "note": "هذا التحديث يفتح النافذة بعد إصلاح اسم ضبط الرسم",
+  "kwestan_version": "1.26 هذا التحديث يصل من الإنترنت ثم يغلق البرنامج ويفتحه",
+  "kwestan_note": "هذا التحديث يصل من الإنترنت ثم يغلق البرنامج ويفتحه",
+  "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe"
 }
