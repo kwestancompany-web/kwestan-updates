@@ -1,6 +1,6 @@
 {
-  "version": "1.24 هذا التحديث يعيد فتح البرنامج بعد تثبيت التحديث",
+  "version": "1.25 هذا التحديث يفتح النافذة بعد إصلاح اسم ضبط الرسم",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "",
-  "note": "هذا التحديث يعيد فتح البرنامج بعد تثبيت التحديث"
+  "note": "هذا التحديث يفتح النافذة بعد إصلاح اسم ضبط الرسم"
 }
