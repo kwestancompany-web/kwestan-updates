@@ -1,6 +1,6 @@
 {
-  "version": "1.23 هذا التحديث يضبط صافي الصفقات على حساب البرنامج ويبين العائد بالعملة المحلية",
+  "version": "1.24 هذا التحديث يعيد فتح البرنامج بعد تثبيت التحديث",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "",
-  "note": "هذا التحديث يضبط صافي الصفقات على حساب البرنامج ويبين العائد بالعملة المحلية"
+  "note": "هذا التحديث يعيد فتح البرنامج بعد تثبيت التحديث"
 }
