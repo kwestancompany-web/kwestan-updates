@@ -1,5 +1,6 @@
 {
-  "version": "1.19",
+  "version": "1.20 هذا التحديث مطاردة تأمين الصفقات وإضافة مستوى فيبو 80.5 وموازنة خط السجل",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
-  "mac": ""
+  "mac": "",
+  "note": "هذا التحديث مطاردة تأمين الصفقات وإضافة مستوى فيبو 80.5 وموازنة خط السجل"
 }
