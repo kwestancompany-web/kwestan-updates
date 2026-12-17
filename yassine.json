@@ -1,6 +1,6 @@
 {
-  "version": "1.22 هذا التحديث يوازن لوحة البرنامج مع حجم الشاشة",
+  "version": "1.23 هذا التحديث يضبط صافي الصفقات على حساب البرنامج ويبين العائد بالعملة المحلية",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "",
-  "note": "هذا التحديث يوازن لوحة البرنامج مع حجم الشاشة"
+  "note": "هذا التحديث يضبط صافي الصفقات على حساب البرنامج ويبين العائد بالعملة المحلية"
 }
