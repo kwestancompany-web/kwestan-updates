@@ -3,7 +3,7 @@
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
   "note": "هذا التحديث يحسب أسبوع التداول من الاثنين حتى نهاية الجمعة بتوقيت الدولة التي فُتح فيها البرنامج",
-  "kwestan_version": "1.28 هذا التحديث يحسب أسبوع التداول من الاثنين حتى نهاية الجمعة بتوقيت الدولة التي فُتح فيها البرنامج",
-  "kwestan_note": "هذا التحديث يحسب أسبوع التداول من الاثنين حتى نهاية الجمعة بتوقيت الدولة التي فُتح فيها البرنامج",
+  "kwestan_version": "1.29 هذا التحديث يجعل ويندوز ينفذ قناة ياسين على حسابه، والرسالة الدعائية تبقى المشتركة",
+  "kwestan_note": "هذا التحديث يجعل ويندوز ينفذ قناة ياسين على حسابه، والرسالة الدعائية تبقى المشتركة",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe"
 }
