@@ -1,9 +1,9 @@
 {
-  "version": "1.30 هذا التحديث يحسب أسبوع التداول من الاثنين حتى نهاية الجمعة بتوقيت الدولة التي فُتح فيها البرنامج",
+  "version": "1.31 هذا التحديث يلغي شرط الستوب 50 بيب وينفذ الدخول حسب قاع الشمعة",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "هذا التحديث يحسب أسبوع التداول من الاثنين حتى نهاية الجمعة بتوقيت الدولة التي فُتح فيها البرنامج",
-  "kwestan_version": "1.29 هذا التحديث يجعل ويندوز ينفذ قناة ياسين على حسابه، والرسالة الدعائية تبقى المشتركة",
-  "kwestan_note": "هذا التحديث يجعل ويندوز ينفذ قناة ياسين على حسابه، والرسالة الدعائية تبقى المشتركة",
+  "note": "هذا التحديث يلغي شرط الستوب 50 بيب وينفذ الدخول حسب قاع الشمعة",
+  "kwestan_version": "1.30 هذا التحديث يلغي شرط الستوب 50 بيب وينفذ الدخول حسب قاع الشمعة",
+  "kwestan_note": "هذا التحديث يلغي شرط الستوب 50 بيب وينفذ الدخول حسب قاع الشمعة",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe"
 }
