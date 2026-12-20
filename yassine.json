@@ -1,9 +1,9 @@
 {
-  "version": "1.31",
+  "version": "1.32",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "هذا التحديث يلغي شرط الستوب 50 بيب وينفذ الدخول حسب قاع الشمعة",
-  "kwestan_version": "1.31",
-  "kwestan_note": "هذا التحديث يعيد قناة الأعرجي إلى تيليغرام على ويندوز والماك",
+  "note": "هذا التحديث يعرض صورة الصفقة وعنوان حركتها بدل مرفوض مؤخرا",
+  "kwestan_version": "1.32",
+  "kwestan_note": "هذا التحديث يعرض صورة الصفقة وعنوان حركتها بدل مرفوض مؤخرا",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe"
 }
