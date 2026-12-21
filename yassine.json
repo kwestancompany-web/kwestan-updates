@@ -1,9 +1,9 @@
 {
-  "version": "1.32",
+  "version": "1.33",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "هذا التحديث يعرض صورة الصفقة وعنوان حركتها بدل مرفوض مؤخرا",
-  "kwestan_version": "1.32",
-  "kwestan_note": "هذا التحديث يعرض صورة الصفقة وعنوان حركتها بدل مرفوض مؤخرا",
+  "note": "هذا التحديث يقرأ صفقة ناسداك وينفذها على رمز المنصة",
+  "kwestan_version": "1.33",
+  "kwestan_note": "هذا التحديث يقرأ صفقة ناسداك وينفذها على رمز المنصة",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe"
 }
