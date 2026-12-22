@@ -1,9 +1,14 @@
 {
   "copy": "windows",
   "version": "1.33",
-  "time": "2026-12-22 16:03:27",
-  "seen": 1797944607.9095576,
+  "time": "2026-12-22 16:53:58",
+  "seen": 1797947638.7962348,
   "update_pending": false,
   "published": "1.33",
-  "problems": []
+  "problems": [
+    "16:22:29 [CHART_TEXT] Error -3 while decompressing data: unknown compression method",
+    "16:43:57 [CHART_TEXT] Error -3 while decompressing data: unknown compression method",
+    "16:48:39 [CHART_TEXT] Error -3 while decompressing data: unknown compression method"
+  ],
+  "whatsapp": ""
 }
