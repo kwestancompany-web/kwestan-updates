@@ -1,9 +1,14 @@
 {
   "copy": "mac",
   "version": "1.33",
-  "time": "2026-12-22 14:20:45",
-  "seen": 1797938445.262537,
+  "time": "2026-12-22 14:17:04",
+  "seen": 1797938224.043585,
   "update_pending": false,
   "published": "1.33",
-  "problems": []
+  "problems": [
+    "12:12:13 [WHATSAPP] مكتبة القراءة غير جاهزة — failed to load goneonize after 3 attempts; last error: goneonize version mismatch: found 0.13.0, expected 0.5.2. Delete C:\\Users\\dll\\OneDrive\\Desktop\\Kwestan OS EX\\_internal\\neonize\\neonize-wind",
+    "12:19:57 [SKIP] تعذر قراءة شمعة الوسيط على إطار الصفقة — لن تُفتح صفقة",
+    "13:05:13 [RISK] تعذر حساب مخاطرة الصفقة — لن يُرسل الأمر",
+    "13:05:30 [RISK] تعذر حساب مخاطرة الصفقة — لن يُرسل الأمر"
+  ]
 }
