@@ -1,8 +1,8 @@
 {
-  "version": "1.44",
+  "version": "1.45",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "ربط واتساب لا يبقى معلقاً بعد جاهزية المكتبة، والتقرير يذكر خطوات الفتح",
+  "note": "فتح واتساب لا ينتظر فحص الوسائط على PATH",
   "kwestan_version": "1.33",
   "kwestan_note": "هذا التحديث يقرأ صفقة ناسداك وينفذها على رمز المنصة",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
