@@ -1,9 +1,10 @@
 {
-  "version": "1.36",
+  "version": "1.37",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "هذا التحديث يوقف خطأ تيليغرام عند إرسال تقرير النسخة",
+  "note": "هذا التحديث يرسل معلومات النسخة عبر الإنترنت ويجلبها النسخ الأخرى من نفس الموقع",
   "kwestan_version": "1.33",
   "kwestan_note": "هذا التحديث يقرأ صفقة ناسداك وينفذها على رمز المنصة",
-  "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe"
+  "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
+  "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json"
 }
