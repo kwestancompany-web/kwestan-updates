@@ -1,12 +1,9 @@
 {
   "copy": "windows",
   "version": "1.33",
-  "time": "2026-12-22 14:17:11",
-  "seen": 1797938231.0061831,
+  "time": "2026-12-22 14:17:53",
+  "seen": 1797938273.5382493,
   "update_pending": false,
   "published": "1.33",
-  "problems": [
-    "11:38:05 [SYSTEM] ConnectionError: Connection to Telegram failed 5 time(s)",
-    "12:12:13 [WHATSAPP] مكتبة القراءة غير جاهزة — failed to load goneonize after 3 attempts; last error: goneonize version mismatch: found 0.13.0, expected 0.5.2. Delete C:\\Users\\dll\\OneDrive\\Desktop\\Kwestan OS EX\\_internal\\neonize\\neonize-wind"
-  ]
+  "problems": []
 }
