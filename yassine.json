@@ -1,8 +1,8 @@
 {
-  "version": "1.51",
+  "version": "1.52",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "طلب الرمز لم يعد يقطع اتصال واتساب قبل ظهور رمز الربط",
+  "note": "رمز المسح إن غاب يُطلب رمز الهاتف، والخيط العالق لا يفتح جلسة ثانية",
   "kwestan_version": "1.33",
   "kwestan_note": "هذا التحديث يقرأ صفقة ناسداك وينفذها على رمز المنصة",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
