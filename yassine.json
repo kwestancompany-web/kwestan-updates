@@ -1,8 +1,8 @@
 {
-  "version": "1.49",
+  "version": "1.50",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "جلسة واتساب المقفلة لم تعد تمنع رمز الربط",
+  "note": "الربط يبدأ بملف جلسة جديد ويظهر رمز واتساب",
   "kwestan_version": "1.33",
   "kwestan_note": "هذا التحديث يقرأ صفقة ناسداك وينفذها على رمز المنصة",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
