@@ -1,10 +1,10 @@
 {
-  "version": "1.57",
+  "version": "1.58",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "أداة الحذف تغلق هذه النسخة ثم تحذف مجلد التثبيت واختصار سطح المكتب",
-  "kwestan_version": "1.37",
-  "kwestan_note": "أداة الحذف تغلق هذه النسخة ثم تحذف مجلد التثبيت واختصار سطح المكتب",
+  "note": "قطع الاتصال يظهر رمز ربط جديد حتى لو كانت الجلسة غير مربوطة أو الملف مقفولاً",
+  "kwestan_version": "1.38",
+  "kwestan_note": "قطع الاتصال يظهر رمز ربط جديد حتى لو كانت الجلسة غير مربوطة أو الملف مقفولاً",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
   "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json"
 }
