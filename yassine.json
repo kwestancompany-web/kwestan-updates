@@ -1,8 +1,8 @@
 {
-  "version": "1.53",
+  "version": "1.54",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "أداة حذف البرنامج داخل ملف التثبيت",
+  "note": "النافذة تبقى مفتوحة إذا تأخر رمز واتساب",
   "kwestan_version": "1.35",
   "kwestan_note": "أداة حذف البرنامج داخل ملف التثبيت",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
