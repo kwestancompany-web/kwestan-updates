@@ -3,8 +3,8 @@
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
   "note": "قطع الاتصال يظهر رمز ربط جديد حتى لو كانت الجلسة غير مربوطة أو الملف مقفولاً",
-  "kwestan_version": "1.39",
-  "kwestan_note": "السطر تحت عائد اليوم يعرض عائد الكلي",
+  "kwestan_version": "1.40",
+  "kwestan_note": "إعادة فتح البرنامج لا تعيد الرسالة الدعائية لمن وصلته",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
   "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json"
 }
