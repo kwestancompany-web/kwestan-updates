@@ -1,10 +1,10 @@
 {
-  "version": "1.58",
+  "version": "1.59",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "قطع الاتصال يظهر رمز ربط جديد حتى لو كانت الجلسة غير مربوطة أو الملف مقفولاً",
-  "kwestan_version": "1.40",
-  "kwestan_note": "إعادة فتح البرنامج لا تعيد الرسالة الدعائية لمن وصلته",
+  "note": "ربط النسخة بصاحبها ولوحة التحكم وخطة بديلة عند فشل التحديث وإعادة جلسة واتساب إذا سقط الخط قبل الرمز",
+  "kwestan_version": "1.41",
+  "kwestan_note": "لوحة النسخ البعيدة وسجل العمليات وخطة بديلة عند فشل التحديث",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
   "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json"
 }
