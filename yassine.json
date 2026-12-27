@@ -3,8 +3,8 @@
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
   "note": "صفقة واتساب بلا معرّف لا تُفتح إذا انقطعت الجلسة",
-  "kwestan_version": "1.44",
-  "kwestan_note": "صفقة واتساب بلا معرّف لا تُفتح إذا انقطعت الجلسة",
+  "kwestan_version": "1.45",
+  "kwestan_note": "لوحة النسخ تعرض صاحب النسخة وحالة الاتصال وسجل العمليات ورقم الإصدار في أسطر",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
   "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json"
 }
