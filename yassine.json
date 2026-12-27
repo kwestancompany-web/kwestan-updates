@@ -1,10 +1,11 @@
 {
-  "version": "1.62",
+  "version": "1.63",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "صفقة واتساب بلا معرّف لا تُفتح إذا انقطعت الجلسة",
-  "kwestan_version": "1.45",
-  "kwestan_note": "لوحة النسخ تعرض صاحب النسخة وحالة الاتصال وسجل العمليات ورقم الإصدار في أسطر",
+  "note": "عند التنزيل يُسأل عن MT5 أو MT4 ثم تُثبَّت المنصة المختارة ثم البرنامج",
+  "kwestan_version": "1.46",
+  "kwestan_note": "البرنامج يعمل على MT5 وMT4 بعد اختيار المنصة",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
-  "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json"
+  "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json",
+  "download": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/Trading.by.Yassine.zip"
 }
