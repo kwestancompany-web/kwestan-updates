@@ -2,9 +2,9 @@
   "version": "1.61",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "سجل العمليات لا يعرض رمز ربط واتساب",
+  "note": "صفقة واتساب المؤجلة لا تُفتح إذا انقطعت الجلسة",
   "kwestan_version": "1.43",
-  "kwestan_note": "سجل العمليات لا يعرض رمز ربط واتساب",
+  "kwestan_note": "صفقة واتساب المؤجلة لا تُفتح إذا انقطعت الجلسة",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
   "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json"
 }
