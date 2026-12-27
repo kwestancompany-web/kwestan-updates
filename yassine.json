@@ -1,10 +1,10 @@
 {
-  "version": "1.59",
+  "version": "1.60",
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
-  "note": "ربط النسخة بصاحبها ولوحة التحكم وخطة بديلة عند فشل التحديث وإعادة جلسة واتساب إذا سقط الخط قبل الرمز",
-  "kwestan_version": "1.41",
-  "kwestan_note": "لوحة النسخ البعيدة وسجل العمليات وخطة بديلة عند فشل التحديث",
+  "note": "صفقة واتساب لا تُفتح إذا انقطعت الجلسة بعد دخول الرسالة",
+  "kwestan_version": "1.42",
+  "kwestan_note": "صفقة واتساب لا تُفتح إذا انقطعت الجلسة بعد دخول الرسالة",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
   "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json"
 }
