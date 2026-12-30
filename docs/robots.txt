@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kwestancompany-web.github.io/kwestan-updates/sitemap.xml
