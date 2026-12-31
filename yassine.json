@@ -3,8 +3,8 @@
   "windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/TradingByYassine.exe",
   "mac": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanMac.zip",
   "note": "عند التنزيل يُسأل عن MT5 أو MT4. إن كانت المنصة المختارة موجودة فلن يُعاد تنزيلها ثم يُثبَّت البرنامج",
-  "kwestan_version": "1.46",
-  "kwestan_note": "البرنامج يعمل على MT5 وMT4 بعد اختيار المنصة",
+  "kwestan_version": "1.47",
+  "kwestan_note": "نسخة الماك ترفع النبض والعائد إلى الإنترنت، والنسخة الماستر تجلبهما",
   "kwestan_windows": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/KwestanOS.exe",
   "status": "https://raw.githubusercontent.com/kwestancompany-web/kwestan-updates/main/yassine_status.json",
   "download": "https://github.com/kwestancompany-web/kwestan-updates/releases/download/trading-by-yassine/Trading.by.Yassine.zip"
